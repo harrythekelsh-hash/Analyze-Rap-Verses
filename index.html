@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111313">
+    <title>Barline — Rap rhyme analyzer</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Barline home">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span>barline<span class="brand-dot">.</span></span>
+      </a>
+      <span class="topbar-note"><span class="live-dot"></span> YOUR WRITING ROOM</span>
+    </header>
+
+    <main>
+      <section class="intro">
+        <p class="eyebrow">WRITE IT. HEAR IT. SEE IT.</p>
+        <h1>Find the pattern<br>in your <span>bars.</span></h1>
+        <p class="intro-copy">Drop in your lyrics. Barline maps rhyme families and breaks down the syllables that make them land.</p>
+      </section>
+
+      <section class="workbench" aria-label="Rhyme analyzer">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">01 / YOUR VERSE</p>
+            <h2>Start with a few lines</h2>
+          </div>
+          <button id="sample-button" class="text-button" type="button">Load an example <span aria-hidden="true">↗</span></button>
+        </div>
+
+        <label class="sr-only" for="lyrics">Your lyrics</label>
+        <textarea id="lyrics" spellcheck="false" placeholder="Type or paste your lyrics here…"></textarea>
+        <div class="editor-footer">
+          <span id="word-count">0 words</span>
+          <button id="analyze-button" class="analyze-button" type="button">Analyze verse <span aria-hidden="true">→</span></button>
+        </div>
+
+        <div class="results-heading">
+          <div>
+            <p class="eyebrow">02 / SOUND MAP</p>
+            <h2>Your rhyme scheme</h2>
+          </div>
+          <div class="view-switch" role="group" aria-label="Highlight mode">
+            <button class="view-button is-active" data-mode="rhyme" type="button" aria-pressed="true">Rhymes</button>
+            <button class="view-button" data-mode="syllable" type="button" aria-pressed="false">Syllables</button>
+          </div>
+        </div>
+
+        <div id="results" class="results" aria-live="polite">
+          <p class="empty-state">Your sound map will show up here.</p>
+        </div>
+
+        <div id="legend" class="legend" aria-label="Rhyme groups"></div>
+        <p class="method-note">Sound matches are estimates based on spelling and common English pronunciations. Read them aloud and trust your ear.</p>
+      </section>
+
+      <footer class="page-footer"><span>MADE FOR THE NEXT GREAT VERSE</span><span>BARLINE <span class="brand-dot">·</span> 01</span></footer>
+    </main>
+  </body>
+</html>
